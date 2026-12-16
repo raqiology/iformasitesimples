@@ -1,0 +1,17 @@
+/* IFORMA – estilos do índice das telas */
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#faf9f5;color:#1f1e1d;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;padding:32px 20px 56px}
+header,h2,.grid{max-width:1100px;margin-left:auto;margin-right:auto}
+h1{font-size:26px;font-weight:600}
+header p{color:#6b6a68;margin-top:6px;font-size:15px}
+h2{margin-top:32px;margin-bottom:12px;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#6b6a68}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+a.card{display:block;background:#fff;border:1px solid #e5e3dc;border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;transition:transform .15s,border-color .15s}
+a.card:hover,a.card:focus-visible{transform:translateY(-3px);border-color:#2e7d32}
+.thumb{overflow:hidden;background:#eef3ee;border-bottom:1px solid #e5e3dc}
+.thumb img{display:block;width:100%;height:auto}
+.info{padding:12px 14px}
+.info strong{display:block;font-size:15px}
+.info span{display:block;margin-top:2px;font-size:12px;color:#6b6a68;word-break:break-all}
+.aviso{max-width:1100px;margin:18px auto 0;background:#e8f3e8;border:1px solid #bcd9bd;border-radius:12px;padding:12px 16px;font-size:14px;color:#1b2a1c}
+.aviso a{color:#1e5a22;font-weight:700}
