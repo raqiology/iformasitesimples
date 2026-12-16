@@ -1,0 +1,587 @@
+/* ==========================================================
+   IFORMA – App do IF Baiano, Campus Alagoinhas
+   Folha de estilos compartilhada por todas as telas.
+   Fontes e imagens ficam na mesma pasta deste arquivo.
+   ========================================================== */
+
+/* ---------- fontes (arquivos locais, sem depender de internet) ---------- */
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:400;font-display:swap;
+  src:url('fraunces-400.woff2') format('woff2')}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:400;font-display:swap;
+  src:url('nunito-400.woff2') format('woff2')}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:600;font-display:swap;
+  src:url('nunito-600.woff2') format('woff2')}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:700;font-display:swap;
+  src:url('nunito-700.woff2') format('woff2')}
+@font-face{font-family:'Nunito';font-style:normal;font-weight:800;font-display:swap;
+  src:url('nunito-800.woff2') format('woff2')}
+
+/* ---------- cores do tema ---------- */
+:root{
+  --verde:#2E7D32;
+  --verde-escuro:#1E4D22;
+  --verde-claro:#CDE8CB;
+  --fundo-pagina:#EEF3EE;
+  --texto:#1B2A1C;
+  --texto-suave:#4B5A4C;
+  --borda:#7E9A81;
+}
+
+/* ---------- base ---------- */
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%}
+body{background:var(--fundo-pagina);display:flex;justify-content:center;
+  font-family:'Nunito',system-ui,sans-serif;-webkit-text-size-adjust:100%}
+button{font-family:inherit;cursor:pointer}
+a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--verde);outline-offset:2px}
+
+/* moldura do celular (390x844) no computador */
+.tela{width:390px;max-width:100%;height:844px;margin:24px 0;border-radius:24px;
+  box-shadow:0 8px 30px rgba(0,0,0,.12)}
+
+/* ===== componentes ===== */
+
+.acao-texto {
+  color: inherit;
+  text-decoration: none;
+  padding: 6px 0;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-sizing: border-box;
+  height: 36px;
+  padding: 0 8px;
+  border-radius: 99px;
+  font-size: 11px;
+  font-weight: 700;
+  flex: none;
+  color: #FFFFFF;
+  background: transparent;
+}
+
+.nav-ativo {
+  background: rgba(255,255,255,0.25);
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1B2A1C;
+}
+
+.campo-input {
+  height: 48px;
+  box-sizing: border-box;
+  border: 1.5px solid #7E9A81;
+  border-radius: 12px;
+  padding: 0 14px;
+  font: inherit;
+  font-weight: 400;
+}
+
+.icone-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  text-decoration: none;
+}
+
+.tela-form {
+  box-sizing: border-box;
+  background: #FFFFFF;
+  font-family: 'Nunito', sans-serif;
+  padding: 28px 28px 32px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  overflow: hidden;
+}
+
+.titulo {
+  margin: 0;
+  font-family: 'Fraunces', serif;
+  font-size: 32px;
+  font-weight: 400;
+  letter-spacing: -0.3px;
+  color: #1E4D22;
+}
+
+.texto-centro {
+  margin: 0;
+  text-align: center;
+  font-size: 14px;
+  color: #4B5A4C;
+}
+
+.link-verde {
+  color: #2E7D32;
+  font-weight: 600;
+}
+
+.comentario-corpo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #1B2A1C;
+}
+
+.comentario-acoes {
+  display: flex;
+  gap: 18px;
+  font-size: 12px;
+  font-weight: 700;
+  color: #4B5A4C;
+}
+
+.acao-verde {
+  color: #2E7D32;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 8px 0;
+}
+
+.logo-form {
+  width: 170px;
+  align-self: center;
+  flex: none;
+}
+
+.btn-primario {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-sizing: border-box;
+  height: 52px;
+  border-radius: 26px;
+  font-size: 16px;
+  font-weight: 700;
+  background: #2E7D32;
+  color: #FFFFFF;
+  border: 0;
+}
+
+.avatar-44 {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #CDE8CB;
+  flex: none;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  margin: -28px -28px 0;
+  padding: 14px 14px;
+  background: #2E7D32;
+  flex: none;
+}
+
+.topbar-logo {
+  height: 32px;
+  flex: none;
+  margin-right: 6px;
+}
+
+.avatar-40 {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #CDE8CB;
+  flex: none;
+}
+
+.texto-suave {
+  font-size: 13px;
+  color: #4B5A4C;
+}
+
+.comentario-linha {
+  display: flex;
+  gap: 12px;
+}
+
+.comentario-linha.resposta {
+  margin-left: 44px;
+}
+
+.avatar-32 {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #CDE8CB;
+  flex: none;
+}
+
+.lista {
+  display: flex;
+  flex-direction: column;
+  margin-top: -6px;
+}
+
+.fab {
+  position: absolute;
+  right: 20px;
+  bottom: 24px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #2E7D32;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.3);
+}
+
+.fab-icone {
+  height: 32px;
+}
+
+.tela-editor {
+  box-sizing: border-box;
+  background: #FFFFFF;
+  font-family: 'Nunito', sans-serif;
+  padding: 16px 16px 24px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.editor-topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 48px;
+  flex: none;
+}
+
+.editor-cancelar {
+  color: #1B2A1C;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 12px 4px;
+}
+
+.btn-pill {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  height: 40px;
+  padding: 0 18px;
+  border-radius: 20px;
+  background: #2E7D32;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.editor-linha {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.editor-corpo {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.editor-titulo {
+  width: 100%;
+  box-sizing: border-box;
+  height: 56px;
+  border: 0;
+  border-bottom: 1px solid #CFDDCF;
+  outline: none;
+  background: transparent;
+  font-family: 'Fraunces', serif;
+  font-size: 24px;
+  color: #1E4D22;
+  padding: 0 0 14px;
+  margin-bottom: 24px;
+}
+
+.editor-texto {
+  width: 100%;
+  height: 270px;
+  box-sizing: border-box;
+  border: 0;
+  outline: none;
+  resize: none;
+  background: transparent;
+  font: inherit;
+  font-size: 20px;
+  color: #1B2A1C;
+  padding: 8px 0;
+}
+
+.espaco {
+  flex: 1;
+}
+
+.editor-rodape {
+  border-top: 1px solid #DCE6DB;
+  padding-top: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.editor-anexo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #4B5A4C;
+  font-size: 14px;
+  font-weight: 600;
+  min-height: 44px;
+}
+
+.denuncia-item {
+  padding: 14px 0;
+  border-bottom: 1px solid #E3EBE2;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 15px;
+  color: #1B2A1C;
+}
+
+.denuncia-acoes {
+  display: flex;
+  gap: 20px;
+}
+
+.post {
+  display: flex;
+  gap: 12px;
+  padding: 14px 0 4px;
+  border-bottom: 1px solid #E3EBE2;
+}
+
+.post-corpo {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 15px;
+  line-height: 1.35;
+  color: #1B2A1C;
+}
+
+.post-data {
+  color: #4B5A4C;
+}
+
+.post-acoes {
+  display: flex;
+  justify-content: space-between;
+  margin-right: 24px;
+}
+
+.denuncia-publica {
+  padding: 18px 0 8px;
+  border-bottom: 1px solid #E3EBE2;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #1B2A1C;
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.denuncia-titulo {
+  font-family: 'Fraunces', serif;
+  font-size: 20px;
+  line-height: 1.25;
+  color: #1E4D22;
+}
+
+.denuncia-acoes-publica {
+  display: flex;
+  gap: 8px;
+  margin-left: -10px;
+}
+
+.btn-secundario {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-sizing: border-box;
+  height: 48px;
+  border-radius: 24px;
+  border: 2px solid #2E7D32;
+  color: #2E7D32;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.comentarios-lista {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  flex: 1;
+  overflow: hidden;
+}
+
+.comentar-barra {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-top: 1px solid #DCE6DB;
+  padding-top: 14px;
+}
+
+.comentar-input {
+  flex: 1;
+  min-width: 0;
+  height: 44px;
+  box-sizing: border-box;
+  border: 1.5px solid #7E9A81;
+  border-radius: 99px;
+  padding: 0 16px;
+  font: inherit;
+  font-size: 14px;
+}
+
+.comentar-enviar {
+  color: #2E7D32;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 12px 0;
+}
+
+.post-imagem {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #DCE6DB;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4B5A4C;
+  font-size: 13px;
+}
+
+.denuncia-texto {
+  margin-top: 4px;
+  font-size: 14px;
+}
+
+.selo-resposta {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #2E7D32;
+}
+
+.tela-inicial {
+  box-sizing: border-box;
+  background: #FFFFFF;
+  font-family: 'Nunito', sans-serif;
+  padding: 48px 32px 56px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.inicial-centro {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.inicial-logo {
+  width: 270px;
+  max-width: 100%;
+}
+
+.inicial-botoes {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.inicial-pergunta {
+  margin: 0 0 8px;
+  text-align: center;
+  font-size: 15px;
+  color: #4B5A4C;
+}
+
+.btn-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-sizing: border-box;
+  height: 56px;
+  border: 0;
+  border-radius: 28px;
+  background: #2E7D32;
+  color: #FFFFFF;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.btn-hero-contorno {
+  border: 2px solid #2E7D32;
+  background: transparent;
+  color: #2E7D32;
+}
+
+
+/* ===== estados criados pelo JavaScript ===== */
+.ativo{color:var(--verde) !important;font-weight:800}
+.campo-erro{border-color:#B3261E !important}
+.msg-erro{color:#B3261E;font-size:13px;font-weight:600;margin:-8px 0 0}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);
+  background:#1B2A1C;color:#fff;padding:12px 18px;border-radius:99px;font-size:14px;font-weight:600;
+  opacity:0;transition:opacity .2s,transform .2s;z-index:50;max-width:90vw;text-align:center;pointer-events:none}
+.toast.visivel{opacity:1;transform:translateX(-50%) translateY(0)}
+.curtido svg,.republicado svg{stroke:var(--verde)}
+
+/* ===== listas que rolam dentro da moldura do celular ===== */
+.lista{flex:1;min-height:0;overflow-y:auto;padding-bottom:84px}
+.comentarios-lista{overflow-y:auto}
+@media (max-width:480px){
+  .lista{flex:none;overflow:visible}
+}
+
+
+/* ===== celular: a tela ocupa tudo ===== */
+@media (max-width:480px){
+  body{background:#fff}
+  .tela{width:100%;height:auto;min-height:100vh;min-height:100dvh;margin:0;border-radius:0;
+    box-shadow:none;overflow-y:auto}
+  .fab{position:fixed}
+}
